@@ -7,5 +7,6 @@
   "accentColor": "",
   "enabledCssSnippets": [
     "line-width"
-  ]
+  ],
+  "showRibbon": true
 }

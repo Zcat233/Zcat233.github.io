@@ -2,7 +2,7 @@
 
 This is an experimental website by Zcat233!
 
-Currently, this site is mainly used to document fragments of daily life — nothing too special~
+Currently, this site is mainly used to document fragments of daily life — nothing too special~ This blog is relatively personal in its positioning — that is, a lot of my ranting and grumbling goes here, since the most normal stuff can just go on WeChat Moments. But it’s not too private either, because the site is public: open to classmates and to the vast internet. So I won’t say things here that shouldn’t be said, and I’ll try to scrub out private information as much as possible.
 
 This site makes a few minor modifications to the original blog project while remaining compatible with Hux Blog.
 
