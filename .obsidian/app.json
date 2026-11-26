@@ -21,6 +21,7 @@
     "highlightr-plugin:unhighlight",
     "highlightr-plugin:highlighter-plugin-menu",
     "editor:cycle-list-checklist",
+    "editor:attach-file",
     "editor:configure-toolbar"
   ]
 }
