@@ -1,6 +1,6 @@
 <!-- 加载 APlayer 的 CSS 和 JS -->
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.css">
-<script src="https://cdn.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.js"></script>
+<link rel="stylesheet" href="{{ "/assets/aplayer/APlayer.min.css" | prepend: site.baseurl }}">
+<script src="{{ "/assets/aplayer/APlayer.min.js" | prepend: site.baseurl }}"></script>
 
 <!-- 播放器容器 -->
 <div id="aplayer-container-{{ include.id | default: 'main' }}"></div>

@@ -63,9 +63,9 @@ kramdown:
 #disqus_username: hux
 
 # Twikoo comments. Set env_id to the public Netlify function URL.
+# The front-end script is self-hosted at /assets/twikoo/twikoo.min.js (2.0.22).
 twikoo:
   env_id: "https://zcatblogtwikoo.netlify.app/.netlify/functions/twikoo"
-  version: "2.0.22"
 
 # Analytics settings
 # Baidu Analytics

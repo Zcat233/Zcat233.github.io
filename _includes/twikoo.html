@@ -9,7 +9,7 @@
     </div>
     <noscript>请启用 JavaScript 查看和发表评论。</noscript>
 </section>
-<script src="https://cdn.jsdelivr.net/npm/twikoo@{{ site.twikoo.version }}/dist/twikoo.min.js"></script>
+<script src="{{ "/assets/twikoo/twikoo.min.js" | prepend: site.baseurl }}"></script>
 <script>
     (async function () {
         var container = document.getElementById('tcomments');
