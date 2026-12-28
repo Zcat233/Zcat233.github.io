@@ -1,7 +1,7 @@
 {% assign twikoo_env_id = site.twikoo.env_id | strip %}
 {% if twikoo_env_id != empty and page.comments != false %}
 <section class="comment" aria-labelledby="comments-heading">
-    <h2 id="comments-heading">评论</h2>
+    <h3 id="comments-heading">评论</h3>
     <div class="twikoo-layout">
         <div id="tcomments"
              data-env-id="{{ twikoo_env_id | escape }}"

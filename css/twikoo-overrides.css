@@ -1,4 +1,5 @@
-/* Scale the composer as a unit and leave published comments at their original size. */
-#tcomments .tk-submit {
+/* Scale the composer and the comment-count/sort toolbar to the same size. */
+#tcomments .tk-submit,
+#tcomments .tk-comments-title {
   zoom: 1.5;
 }
