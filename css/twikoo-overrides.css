@@ -1,29 +1,4 @@
-/*
- * Twikoo 2.0.22's controls use fixed 32px heights and 14px text.
- * Scale only the comment form controls to match the blog's mobile typography.
- */
-#tcomments.twikoo .tk-submit .tk-meta-input .tk-input__inner,
-#tcomments.twikoo .tk-submit .tk-meta-input .tk-input-group__prepend,
-#tcomments.twikoo .tk-submit .tk-textarea .tk-input__inner {
-  font-size: 1rem;
-  min-height: 44px;
-}
-
-#tcomments.twikoo .tk-submit .tk-meta-input .tk-input__inner {
-  height: 44px;
-  line-height: 44px;
-}
-
-#tcomments.twikoo .tk-submit .tk-meta-input .tk-input-group__prepend {
-  height: 44px;
-  line-height: 42px;
-}
-
-#tcomments.twikoo .tk-submit .tk-textarea .tk-input__inner {
-  min-height: 120px;
-  line-height: 1.5;
-}
-
-#tcomments.twikoo .tk-submit .tk-button {
-  font-size: 1rem;
+/* Scale the composer as a unit and leave published comments at their original size. */
+#tcomments .tk-submit {
+  zoom: 1.5;
 }
