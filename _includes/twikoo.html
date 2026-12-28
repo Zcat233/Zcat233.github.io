@@ -1,0 +1,26 @@
+{% assign twikoo_env_id = site.twikoo.env_id | strip %}
+{% if twikoo_env_id != empty and page.comments != false %}
+<section class="comment" aria-labelledby="comments-heading">
+    <h2 id="comments-heading">评论</h2>
+    <div id="tcomments"
+         data-env-id="{{ twikoo_env_id | escape }}"
+         data-path="{{ page.url | relative_url | escape }}"></div>
+    <noscript>请启用 JavaScript 查看和发表评论。</noscript>
+</section>
+<script src="https://cdn.jsdelivr.net/npm/twikoo@{{ site.twikoo.version }}/dist/twikoo.min.js"></script>
+<script>
+    (async function () {
+        var container = document.getElementById('tcomments');
+        try {
+            await window.twikoo.init({
+                envId: container.dataset.envId,
+                el: '#tcomments',
+                path: container.dataset.path
+            });
+        } catch (error) {
+            container.textContent = '评论加载失败，请稍后刷新页面重试。';
+            console.error('Twikoo initialization failed', error);
+        }
+    })();
+</script>
+{% endif %}

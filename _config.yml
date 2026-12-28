@@ -62,8 +62,10 @@ kramdown:
 # Disqus settings
 #disqus_username: hux
 
-# Netease settings
-netease_comment: true
+# Twikoo comments. Set env_id to the public Netlify function URL.
+twikoo:
+  env_id: "https://zcatblogtwikoo.netlify.app/.netlify/functions/twikoo"
+  version: "2.0.22"
 
 # Analytics settings
 # Baidu Analytics
